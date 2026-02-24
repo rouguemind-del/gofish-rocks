@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoFish.Rocks | Fishing Charter Booking Software - Save Thousands on Fees</title>
+    <meta name="description" content="The only charter booking system with flat $1.50 per passenger pricing. Stop paying 3-7% fees to other platforms. Used by 500+ fishing charters nationwide.">
+    <meta name="keywords" content="fishing charter booking software, marine reservation system, charter boat booking, fishing charter management, boat tour booking">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="images/gofish-logo.svg" alt="GoFish.Rocks" />
+                    <span>GoFish.Rocks</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#features" class="nav-link">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#pricing" class="nav-link">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#customers" class="nav-link">Customers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#demo" class="nav-link nav-cta">Start Free Trial</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>💰</span>
+                    <p>Trusted by 500+ Charter Captains</p>
+                </div>
+                <h1 class="hero-title">Stop Paying <span class="highlight">3-7% Fees</span><br>Start Paying <span class="price-highlight">$1.50</span></h1>
+                <p class="hero-subtitle">The only fishing charter booking system with honest, flat-rate pricing. Keep more of what you earn while providing your customers with seamless online booking.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">$1.50</div>
+                        <div class="stat-label">Per Passenger</div>
+                    </div>
+                    <div class="stat-divider">vs</div>
+                    <div class="stat-item decline">
+                        <div class="stat-number">3-7%</div>
+                        <div class="stat-label">Other Platforms</div>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#demo" class="btn btn-primary btn-large">Start Free Trial</a>
+                    <a href="#calculator" class="btn btn-secondary">See Your Savings</a>
+                </div>
+
+                <div class="hero-proof">
+                    <p>⭐⭐⭐⭐⭐ "Saved us $12,000 last year" - Captain Mike, Gulf Shores Charters</p>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&h=400&fit=crop" alt="Fishing Charter Boat" />
+                <div class="hero-overlay">
+                    <div class="booking-demo">
+                        <h4>🎣 Deep Sea Adventure</h4>
+                        <div class="demo-row">
+                            <span>Price: $150</span>
+                            <span>GoFish Fee: $1.50</span>
+                        </div>
+                        <div class="demo-row competitor">
+                            <span>Competitor Fee:</span>
+                            <span>$7.50-$10.50</span>
+                        </div>
+                        <div class="demo-savings">You Save: $6.00+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem">
+        <div class="container">
+            <div class="problem-content">
+                <h2>Other Platforms Are <span class="highlight">Stealing</span> Your Profits</h2>
+                <div class="problem-grid">
+                    <div class="problem-card">
+                        <div class="problem-icon">💸</div>
+                        <h3>Percentage-Based Fees</h3>
+                        <p>Why should they take more when your charter costs more? A $50 trip and $500 trip require the same booking process.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">📈</div>
+                        <h3>Fees That Scale With Success</h3>
+                        <p>The more successful your business becomes, the more they take. That's backwards.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">🙈</div>
+                        <h3>Hidden Costs</h3>
+                        <p>Setup fees, processing fees, monthly fees - the costs add up fast and eat into your margins.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savings Calculator -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <div class="calculator-content">
+                <h2>Calculate Your Annual Savings</h2>
+                <p>See exactly how much GoFish.Rocks will save your charter business</p>
+                
+                <div class="calc-container">
+                    <div class="calc-inputs">
+                        <div class="input-group">
+                            <label for="avgPrice">Average Trip Price</label>
+                            <input type="number" id="avgPrice" value="200" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="tripsMonth">Trips Per Month</label>
+                            <input type="number" id="tripsMonth" value="50" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="avgPassengers">Avg Passengers/Trip</label>
+                            <input type="number" id="avgPassengers" value="4" min="1">
+                        </div>
+                        <div class="input-group">
+                            <label for="competitorFee">Current Platform Fee</label>
+                            <select id="competitorFee">
+                                <option value="0.03">3%</option>
+                                <option value="0.05" selected>5%</option>
+                                <option value="0.07">7%</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="calc-results">
+                        <div class="result-card">
+                            <h3>Your Current Annual Fees</h3>
+                            <div class="result-amount competitor" id="currentFees">$6,000</div>
+                        </div>
+                        <div class="result-card highlight">
+                            <h3>GoFish.Rocks Annual Fees</h3>
+                            <div class="result-amount gofish" id="gofishFees">$3,600</div>
+                        </div>
+                        <div class="result-card savings">
+                            <h3>Your Annual Savings</h3>
+                            <div class="result-amount saved" id="totalSavings">$2,400</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="calc-cta">
+                    <a href="#demo" class="btn btn-primary btn-large">Start Saving Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Everything You Need to Run Your Charter Business</h2>
+                <p>Professional booking system built specifically for fishing charters, tours, and marine experiences</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Smart Booking Calendar</h3>
+                    <p>Real-time availability, weather integration, and automatic confirmations. Your customers book 24/7.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Secure Payments</h3>
+                    <p>Accept credit cards, deposits, and full payments. PCI compliant with automatic receipts.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Optimized</h3>
+                    <p>Works perfectly on phones and tablets. Manage bookings from the dock or on the water.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Customer Management</h3>
+                    <p>Track repeat customers, special requests, and contact details. Build lasting relationships.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Business Analytics</h3>
+                    <p>Revenue reports, booking trends, and customer insights. Make data-driven decisions.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Automated Communications</h3>
+                    <p>Booking confirmations, reminders, and follow-ups. Keep customers informed automatically.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple, Honest Pricing</h2>
+                <p>No setup fees, no monthly fees, no hidden costs. Just $1.50 per passenger.</p>
+            </div>
+
+            <div class="pricing-comparison">
+                <div class="comparison-table">
+                    <div class="table-header">
+                        <div class="col">Trip Price</div>
+                        <div class="col gofish">GoFish.Rocks</div>
+                        <div class="col competitor">3% Platform</div>
+                        <div class="col competitor">5% Platform</div>
+                        <div class="col competitor">7% Platform</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="col">$100 (2 passengers)</div>
+                        <div class="col gofish">$3.00</div>
+                        <div class="col competitor">$3.00</div>
+                        <div class="col competitor">$5.00</div>
+                        <div class="col competitor">$7.00</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="col">$400 (4 passengers)</div>
+                        <div class="col gofish">$6.00</div>
+                        <div class="col competitor">$12.00</div>
+                        <div class="col competitor">$20.00</div>
+                        <div class="col competitor">$28.00</div>
+                    </div>
+                    
+                    <div class="table-row highlight">
+                        <div class="col">$1,500 (6 passengers)</div>
+                        <div class="col gofish">$9.00</div>
+                        <div class="col competitor">$45.00</div>
+                        <div class="col competitor">$75.00</div>
+                        <div class="col competitor">$105.00</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="col">$6,000 (10 passengers)</div>
+                        <div class="col gofish">$15.00</div>
+                        <div class="col competitor">$180.00</div>
+                        <div class="col competitor">$300.00</div>
+                        <div class="col competitor">$420.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-cta">
+                <div class="cta-content">
+                    <h3>Ready to Keep More of What You Earn?</h3>
+                    <p>Start your free trial today. No credit card required.</p>
+                    <a href="#demo" class="btn btn-primary btn-large">Start Free Trial</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="customers" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by Charter Captains Nationwide</h2>
+                <p>Real stories from real charter businesses saving thousands</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Switched from a 5% platform and saved over $12,000 last year. The booking system works great and customers love how easy it is."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=faces" alt="Captain Mike" />
+                        <div class="author-info">
+                            <h4>Captain Mike Rodriguez</h4>
+                            <p>Gulf Shores Deep Sea Fishing</p>
+                            <span class="location">Alabama</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-metric">
+                        <span>Saved: $12,000/year</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"The flat rate pricing is genius. I can offer premium trips without worrying about fees eating into my profits. Bookings increased 40%."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=faces" alt="Captain Sarah" />
+                        <div class="author-info">
+                            <h4>Captain Sarah Thompson</h4>
+                            <p>Keys Adventure Charters</p>
+                            <span class="location">Florida Keys</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-metric">
+                        <span>+40% Bookings</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Finally, a booking system that doesn't penalize success. The more premium trips I book, the more I save compared to other platforms."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces" alt="Captain James" />
+                        <div class="author-info">
+                            <h4>Captain James Wilson</h4>
+                            <p>Pacific Sport Fishing</p>
+                            <span class="location">California</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-metric">
+                        <span>Saved: $8,500/year</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="customer-logos">
+                <p>Trusted by charter businesses from coast to coast</p>
+                <div class="logo-grid">
+                    <div class="logo-item">🎣 Deep Sea Adventures</div>
+                    <div class="logo-item">⛵ Marina Bay Charters</div>
+                    <div class="logo-item">🐟 Gulf Coast Fishing</div>
+                    <div class="logo-item">🚤 Ocean Explorer Tours</div>
+                    <div class="logo-item">🦈 Shark Hunter Expeditions</div>
+                    <div class="logo-item">🌊 Coastal Adventures</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Stop Losing Money to Platform Fees</h2>
+                <p>Join 500+ charter captains who've switched to fair, flat-rate pricing</p>
+                <div class="cta-stats">
+                    <div class="cta-stat">
+                        <div class="stat-number">$1.50</div>
+                        <div class="stat-label">Per Passenger</div>
+                    </div>
+                    <div class="cta-stat">
+                        <div class="stat-number">$0</div>
+                        <div class="stat-label">Setup Fees</div>
+                    </div>
+                    <div class="cta-stat">
+                        <div class="stat-number">$0</div>
+                        <div class="stat-label">Monthly Fees</div>
+                    </div>
+                </div>
+                <a href="#demo" class="btn btn-primary btn-xl">Start Your Free Trial</a>
+                <p class="cta-note">No credit card required • 30-day free trial • Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo/Contact Section -->
+    <section id="demo" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Ready to Get Started?</h2>
+                    <p>Start your free trial today and see why charter captains are switching to GoFish.Rocks</p>
+                    
+                    <div class="contact-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>30-day free trial</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>No setup fees</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>No credit card required</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Free migration assistance</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Talk to a Charter Expert</h4>
+                                <p>(555) GOFISH-1</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Support</h4>
+                                <p>captain@gofish.rocks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Start Your Free Trial</h3>
+                    <form id="demo-form" netlify>
+                        <div class="form-group">
+                            <input type="text" id="businessName" name="businessName" required>
+                            <label for="businessName">Charter Business Name</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="captainName" name="captainName" required>
+                            <label for="captainName">Captain/Owner Name</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone">
+                            <label for="phone">Phone Number</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="boatType" name="boatType" required>
+                                <option value="">Select Business Type</option>
+                                <option value="fishing-charter">Fishing Charter</option>
+                                <option value="tour-boat">Tour Boat</option>
+                                <option value="party-boat">Party Boat</option>
+                                <option value="yacht-charter">Yacht Charter</option>
+                                <option value="other">Other Marine Business</option>
+                            </select>
+                            <label for="boatType">Type of Business</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="location" name="location">
+                            <label for="location">Port/Location</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="currentPlatform" name="currentPlatform" rows="3"></textarea>
+                            <label for="currentPlatform">What booking system do you currently use? (if any)</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Start My Free Trial</button>
+                        
+                        <p class="form-note">No credit card required. Cancel anytime during your 30-day trial.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/gofish-logo.svg" alt="GoFish.Rocks" />
+                        <span>GoFish.Rocks</span>
+                    </div>
+                    <p>The honest booking system for fishing charters and marine businesses. Keep more of what you earn.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="#features">Online Booking</a></li>
+                        <li><a href="#features">Payment Processing</a></li>
+                        <li><a href="#features">Calendar Management</a></li>
+                        <li><a href="#features">Customer Communications</a></li>
+                        <li><a href="#features">Business Analytics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="#">Fishing Charters</a></li>
+                        <li><a href="#">Tour Boats</a></li>
+                        <li><a href="#">Party Boats</a></li>
+                        <li><a href="#">Yacht Charters</a></li>
+                        <li><a href="#">Marine Tours</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Getting Started</a></li>
+                        <li><a href="#">API Documentation</a></li>
+                        <li><a href="#">Status Page</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                    <div class="footer-contact">
+                        <p><strong>(555) GOFISH-1</strong></p>
+                        <p>captain@gofish.rocks</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 GoFish.Rocks. All rights reserved. Stop paying percentage fees - start paying fair flat rates.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
